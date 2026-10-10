@@ -1,0 +1,1 @@
+yo como producto debo consultar los albunes existntes
